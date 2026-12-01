@@ -50,7 +50,8 @@
 <table align="center" cellspacing="12">
   <tr>
     <td width="25%" align="center">
-      <h3>🍽️ WellPlate</h3>
+      <h3> <img width="30" height="30" alt="wellPlate logo" src="https://github.com/user-attachments/assets/a61d66ae-64c9-4b99-b13a-803799a67483" />
+WellPlate</h3>
       <p>MERN Stack Recipe Application</p>
       <a href="https://github.com/safeenashems/WellPlate"><img src="https://img.shields.io/badge/View_Project-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="View WellPlate" /></a>
     </td>
