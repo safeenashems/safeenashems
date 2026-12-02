@@ -55,6 +55,12 @@ WellPlate</h3>
       <p>MERN Stack Recipe Application</p>
       <a href="https://github.com/safeenashems/WellPlate"><img src="https://img.shields.io/badge/View_Project-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="View WellPlate" /></a>
     </td>
+     <td width="25%" align="center">
+      <h3> <img width="30" height="30" alt="wellPlate logo" src="https://github.com/user-attachments/assets/a61d66ae-64c9-4b99-b13a-803799a67483" />
+FARM FRESH</h3>
+      <p>Stock Management Dashboard Application</p>
+      <a href="https://github.com/safeenashems/WellPlate"><img src="https://img.shields.io/badge/View_Project-8A2BE2?style=for-the-badge&logo=github&logoColor=white" alt="View WellPlate" /></a>
+    </td>
     <td width="25%" align="center">
       <h3><img width="30" height="30" alt="logo" src="https://github.com/user-attachments/assets/21120322-638b-4a7e-ad26-fb8a5a3a7269" />
  GlamMart</h3>
